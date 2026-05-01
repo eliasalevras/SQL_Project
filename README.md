@@ -1,1 +1,2 @@
 # SQL_Project
+Designed and implemented a comprehensive relational database for a TV-on-demand service using MySQL. The system models core entities such as films, series, customers, rentals, subscriptions, and payments. It supports key user activities including tracking rentals, managing subscription plans, and processing transactions. Focused on efficient schema design, data integrity, and optimized queries to ensure reliable and scalable performance.
